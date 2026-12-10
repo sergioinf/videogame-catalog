@@ -1,0 +1,17 @@
+{
+  "plataformas": [
+    {
+      "nombre": "Game Boy Advance",
+      "juegos": [
+        { "nombre": "Juego de ejemplo 1", "imagen": "img/juego1.jpg", "categorias": ["Plataformas", "Aventura"] },
+        { "nombre": "Juego de ejemplo 2", "imagen": "img/juego2.jpg", "categorias": ["RPG"] }
+      ]
+    },
+    {
+      "nombre": "PC",
+      "juegos": [
+        { "nombre": "Juego de ejemplo 3", "imagen": "img/juego3.jpg", "categorias": ["RPG", "Aventura"] }
+      ]
+    }
+  ]
+}

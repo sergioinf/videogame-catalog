@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mis juegos</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; padding: 32px 16px; color: #c7d5e0;
+         background: linear-gradient(#2a475e, #1b2838 420px) #1b2838;
+         font-family: "Motiva Sans", Arial, Helvetica, sans-serif; }
+  header, main { max-width: 1100px; margin: 0 auto; }
+  h1 { margin: 0 0 16px; color: #fff; font-weight: 300; text-transform: uppercase; letter-spacing: .12em; }
+  h2 { margin: 32px 0 12px; color: #fff; font-size: 1rem; font-weight: 400; text-transform: uppercase;
+       letter-spacing: .08em; padding-bottom: 8px; border-bottom: 1px solid #66c0f455; }
+  nav { display: flex; flex-wrap: wrap; gap: 4px; padding: 8px; background: #0003; }
+  nav + nav { margin-top: 4px; }
+  button { font: inherit; font-size: .85rem; color: #67c1f5; background: #67c1f51a; border: 0;
+           border-radius: 2px; padding: 7px 14px; cursor: pointer; }
+  button:hover { color: #fff; background: #67c1f566; }
+  button[aria-pressed="true"] { color: #fff; background: linear-gradient(90deg, #06bfff, #2d73ff); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+  .tile { position: relative; margin: 0; aspect-ratio: 2 / 3; overflow: hidden; background: #16202d;
+          box-shadow: 0 3px 8px #0007; animation: entrar .4s ease both; transition: transform .2s, box-shadow .2s; }
+  .tile:hover { transform: translateY(-4px) scale(1.04); box-shadow: 0 12px 26px #000b; z-index: 1; }
+  .tile::after { content: ""; position: absolute; inset: 0; pointer-events: none; transform: translateX(-100%);
+                 background: linear-gradient(115deg, transparent 35%, #fff3 50%, transparent 65%); transition: transform .5s; }
+  .tile:hover::after { transform: translateX(100%); }
+  .tile img, .inicial { width: 100%; height: 100%; object-fit: cover; display: grid; place-items: center; }
+  .inicial { font-size: 4rem; font-weight: 200; color: #66c0f4; }
+  figcaption { position: absolute; inset: auto 0 0; padding: 28px 10px 10px; font-size: .85rem; color: #fff;
+               background: linear-gradient(transparent, #0e141bf2 60%); }
+  @keyframes entrar { from { opacity: 0; transform: translateY(16px); } }
+  @media (prefers-reduced-motion: reduce) { .tile, .tile::after { animation: none; transition: none; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Mis juegos</h1>
+  <nav id="plataformas" aria-label="Plataforma"></nav>
+  <nav id="categorias" aria-label="Categoría"></nav>
+</header>
+<main id="contenido"></main>
+
+<script>
+const $ = id => document.getElementById(id);
+const crear = (etiqueta, props = {}) => Object.assign(document.createElement(etiqueta), props);
+let datos = [], plataforma = null, categoria = null;
+
+const categoriasDe = j => j.categorias?.length ? j.categorias : ['Sin categoría'];
+const unicas = juegos => [...new Set(juegos.flatMap(categoriasDe))].sort((a, b) => a.localeCompare(b, 'es'));
+
+function botones(nav, valores, actual, textoTodos, alElegir) {
+  nav.replaceChildren(...[null, ...valores].map(v => {
+    const b = crear('button', { textContent: v ?? textoTodos, onclick: () => alElegir(v) });
+    b.setAttribute('aria-pressed', v === actual);
+    return b;
+  }));
+}
+
+function tarjeta(juego, i) {
+  const tile = crear('figure', { className: 'tile' });
+  tile.style.animationDelay = `${Math.min(i * 40, 600)}ms`;
+  const inicial = crear('div', { className: 'inicial', textContent: juego.nombre.charAt(0) });
+  if (juego.imagen) {
+    const img = crear('img', { src: juego.imagen, alt: '', loading: 'lazy' });
+    img.onerror = () => img.replaceWith(inicial);
+    tile.append(img);
+  } else {
+    tile.append(inicial);
+  }
+  tile.append(crear('figcaption', { textContent: juego.nombre }));
+  return tile;
+}
+
+function pintar() {
+  const visibles = datos.filter(p => !plataforma || p.nombre === plataforma);
+  const disponibles = unicas(visibles.flatMap(p => p.juegos));
+  if (!disponibles.includes(categoria)) categoria = null;
+
+  botones($('plataformas'), datos.map(p => p.nombre), plataforma, 'Todas las plataformas',
+          v => { plataforma = v; pintar(); });
+  botones($('categorias'), disponibles, categoria, 'Todas las categorías',
+          v => { categoria = v; pintar(); });
+
+  let i = 0;
+  $('contenido').replaceChildren(...visibles.flatMap(p => {
+    const juegos = p.juegos.filter(j => !categoria || categoriasDe(j).includes(categoria));
+    if (!juegos.length) return [];
+    const seccion = crear('section');
+    const grid = crear('div', { className: 'grid' });
+    grid.append(...juegos.map(j => tarjeta(j, i++)));
+    seccion.append(crear('h2', { textContent: p.nombre }), grid);
+    return [seccion];
+  }));
+}
+
+fetch('juegos.json')
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(json => { datos = json.plataformas; pintar(); })
+  .catch(e => $('contenido').textContent = 'No se pudo cargar juegos.json: ' + e.message);
+</script>
+</body>
+</html>
