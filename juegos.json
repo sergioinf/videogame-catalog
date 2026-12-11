@@ -378,6 +378,13 @@
           ]
         },
         {
+          "nombre": "Need for Speed: ProStreet",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/b018c185922d15892813095e6205283a.jpg",
+          "categorias": [
+            "Carreras"
+          ]
+        },
+        {
           "nombre": "Rayman Raving Rabbids",
           "imagen": "https://cdn2.steamgriddb.com/thumb/3e358c308368853e1ee163edf300472a.jpg",
           "categorias": [
@@ -451,7 +458,7 @@
       "juegos": [
         {
           "nombre": "Assassin's Creed",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/a5eb02f2e24db13fe5e4826cfd515b84.jpg",
           "categorias": [
             "Acción",
             "Aventura",
@@ -461,7 +468,7 @@
         },
         {
           "nombre": "Assassin's Creed II",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/cdce438411ff615eca8e86188f567c1a.jpg",
           "categorias": [
             "Acción",
             "Aventura",
@@ -471,7 +478,7 @@
         },
         {
           "nombre": "Assassin's Creed III",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/5d032420ce52894fa826e0fea5a60ac5.jpg",
           "categorias": [
             "Acción",
             "Aventura",
@@ -481,7 +488,7 @@
         },
         {
           "nombre": "Assassin's Creed IV: Black Flag",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/ccfe7678d2412fe68fc540485c23a0b9.jpg",
           "categorias": [
             "Acción",
             "Aventura",
@@ -491,7 +498,7 @@
         },
         {
           "nombre": "Assassin's Creed: La Hermandad",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/fc535d4ae8496bf8ed9e3cd8895f5b71.jpg",
           "categorias": [
             "Acción",
             "Aventura",
@@ -501,7 +508,7 @@
         },
         {
           "nombre": "Assassin's Creed: Revelations",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/105fb0578a9e90c458f69bad63c38709.png",
           "categorias": [
             "Acción",
             "Aventura",
@@ -510,7 +517,7 @@
         },
         {
           "nombre": "Batman: Arkham Origins",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/2a17dafef6f0b54770c97b59b51e28e2.jpg",
           "categorias": [
             "Acción",
             "Aventura",
@@ -519,22 +526,22 @@
         },
         {
           "nombre": "BioShock",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/9f3c7d34f039deea6e0b444c8c8a3bbc.jpg",
           "categorias": [
             "Shooter",
             "Aventura"
           ]
         },
         {
-          "nombre": "BlazBlue",
-          "imagen": "",
+          "nombre": "BlazBlue Calamity Trigger",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/ad07f8da97629110312a6133072bfd47.jpg",
           "categorias": [
             "Lucha"
           ]
         },
         {
           "nombre": "Bolt",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/50da2c26a3517562b6eb89930b45789b.jpg",
           "categorias": [
             "Acción",
             "Plataformas"
@@ -542,42 +549,42 @@
         },
         {
           "nombre": "Call of Duty: Black Ops",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/740b729f1512557043b5a4193f76c1fb.jpg",
           "categorias": [
             "Shooter"
           ]
         },
         {
           "nombre": "Call of Duty: Black Ops II",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/3583087865c3dfc83328b6f75ebaeb65.jpg",
           "categorias": [
             "Shooter"
           ]
         },
         {
           "nombre": "Call of Duty 4: Modern Warfare",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/ea53ca95f0eea7bcb4e446db6ebff144.jpg",
           "categorias": [
             "Shooter"
           ]
         },
         {
           "nombre": "Call of Duty: Modern Warfare 2",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/cc96d0754de7d47e9a9a709eb2cd451f.jpg",
           "categorias": [
             "Shooter"
           ]
         },
         {
           "nombre": "Call of Duty: Modern Warfare 3",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/b/bf/Call_of_Duty_Modern_Warfare_3_box_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/0966a2a1d72914b40a6c29a88b44e104.jpg",
           "categorias": [
             "Shooter"
           ]
         },
         {
           "nombre": "Demon's Souls",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/9/91/Demon%27s_Souls_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/34309fe518caef116cae4c583cd5a746.jpg",
           "categorias": [
             "RPG",
             "Soulslike"
@@ -585,21 +592,21 @@
         },
         {
           "nombre": "Dragon Ball: Raging Blast",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/d/d5/Dragon_Ball_Raging_Blast.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/c67c29b9af254fbd6163531370a74369.jpg",
           "categorias": [
             "Lucha"
           ]
         },
         {
           "nombre": "EyePet",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/0/0e/EyePet_Box.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/473615e7b07338f6d75bebb6045db5ad.jpg",
           "categorias": [
             "Simulación"
           ]
         },
         {
           "nombre": "Formula One Championship Edition",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/d/d3/Formula_One_Championship_Edition.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/ff61abb20fd16b500d186e1ab00eac71.jpg",
           "categorias": [
             "Carreras",
             "Deportes"
@@ -607,7 +614,7 @@
         },
         {
           "nombre": "Gran Turismo 5",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/8/8b/GT5-boxart-final-EU.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/0b5a37bc2c7f039ceed54c28073e35b9.jpg",
           "categorias": [
             "Carreras",
             "Simulación"
@@ -615,7 +622,7 @@
         },
         {
           "nombre": "inFamous",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/2/2b/Infamous-cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/9198689b820fc4a59bdcaa334b8cfbd5.jpg",
           "categorias": [
             "Acción",
             "Mundo abierto"
@@ -623,7 +630,7 @@
         },
         {
           "nombre": "inFamous 2",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/d/db/Infamous_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/c97b9d6d58fba2e9e9d9c7d05b2a9539.jpg",
           "categorias": [
             "Acción",
             "Mundo abierto"
@@ -631,28 +638,28 @@
         },
         {
           "nombre": "Killzone 3",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/9/91/Killzone_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/8188806ca1e7c963b44221e6cb5637a2.jpg",
           "categorias": [
             "Shooter"
           ]
         },
         {
           "nombre": "LittleBigPlanet",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/c/c1/LittleBigPlanetOfficialUKBoxArt.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/432e5dae16cd6cbd1e89adbec002b283.jpg",
           "categorias": [
             "Plataformas"
           ]
         },
         {
           "nombre": "Lost Planet 2",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/ac936595d26d8c1d3d2db539dce0fffa.jpg",
           "categorias": [
             "Shooter"
           ]
         },
         {
           "nombre": "Midnight Club: Los Angeles",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/39df89088e26527b6113a1bb247ba69a.jpg",
           "categorias": [
             "Carreras",
             "Mundo abierto"
@@ -660,14 +667,14 @@
         },
         {
           "nombre": "ModNation Racers",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/1112c32e6b1469aff5ffcc350de0b23f.jpg",
           "categorias": [
             "Carreras"
           ]
         },
         {
           "nombre": "MotoGP 08",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/130bbbd2b53d3da17711a2d2b95466b1.jpg",
           "categorias": [
             "Carreras",
             "Deportes"
@@ -675,21 +682,21 @@
         },
         {
           "nombre": "MotorStorm: Pacific Rift",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/c4d28214d9997ca4972d4cf71e614ef0.png",
           "categorias": [
             "Carreras"
           ]
         },
         {
           "nombre": "Need for Speed: Shift",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/c5116a04beebe9732a79db3192fe3ccd.jpg",
           "categorias": [
             "Carreras"
           ]
         },
         {
           "nombre": "Piratas del Caribe: En el fin del mundo",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/ef8ddaf4597e01e2c1beaa82aa60f456.jpg",
           "categorias": [
             "Acción",
             "Aventura"
@@ -697,7 +704,7 @@
         },
         {
           "nombre": "Planet 51",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/ad08f9587a8bd0101df524ea10f421dd.jpg",
           "categorias": [
             "Aventura",
             "Acción"
@@ -705,7 +712,7 @@
         },
         {
           "nombre": "Red Dead Redemption",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/94f88ceb11d0e2e52a7344dc94648c75.jpg",
           "categorias": [
             "Acción",
             "Aventura",
@@ -714,21 +721,21 @@
         },
         {
           "nombre": "Sonic Generations",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/2d228295cd1d5034220c4b20f70d9a52.jpg",
           "categorias": [
             "Plataformas"
           ]
         },
         {
           "nombre": "Spider-Man: El reino de las sombras",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/0fc85db957133bc497e287f3f8797c88.jpg",
           "categorias": [
             "Acción"
           ]
         },
         {
           "nombre": "The Elder Scrolls V: Skyrim",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/2cc9e73d768246f2569c6f1ce43c163e.jpg",
           "categorias": [
             "RPG",
             "Mundo abierto"
@@ -736,7 +743,7 @@
         },
         {
           "nombre": "The Last of Us",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/849d7b8124e44421cf640466299db4dc.jpg",
           "categorias": [
             "Acción",
             "Aventura",
@@ -745,14 +752,14 @@
         },
         {
           "nombre": "The Shoot",
-          "imagen": "",
+          "imagen": "https://m.media-amazon.com/images/I/61jReRMZojL.jpg",
           "categorias": [
             "Shooter"
           ]
         },
         {
           "nombre": "Tomb Raider: Anniversary",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/d3927e7da14cde9a010bdc3a860b787e.png",
           "categorias": [
             "Aventura",
             "Plataformas"
@@ -760,7 +767,7 @@
         },
         {
           "nombre": "Tomb Raider: Legend",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/9d3ad6e423791327e783a9fff77a299b.jpg",
           "categorias": [
             "Aventura",
             "Plataformas"
@@ -768,7 +775,7 @@
         },
         {
           "nombre": "Tomb Raider: Underworld",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/968db5cc2c10830b3fc30749ae8da49a.jpg",
           "categorias": [
             "Aventura",
             "Plataformas"
@@ -776,7 +783,7 @@
         },
         {
           "nombre": "Toy Story 3: El videojuego",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/2ed792f39611e03f115b0f26930305af.jpg",
           "categorias": [
             "Plataformas",
             "Aventura"
@@ -784,14 +791,14 @@
         },
         {
           "nombre": "TRON: Evolution",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/17fa24a1f9bbbb9f645c74a209e33254.jpg",
           "categorias": [
             "Acción"
           ]
         },
         {
           "nombre": "Uncharted 2: El reino de los ladrones",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/7f8d79e1bfaa36d8cd59830d559c5df3.jpg",
           "categorias": [
             "Acción",
             "Aventura"
@@ -799,7 +806,7 @@
         },
         {
           "nombre": "Uncharted 3: La traición de Drake",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/c77fe938475d68aecc38d2a49400979b.jpg",
           "categorias": [
             "Acción",
             "Aventura"
@@ -807,14 +814,14 @@
         },
         {
           "nombre": "Vanquish",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/2ebcdae9bbf2c2dbc0228d7bccc805a4.jpg",
           "categorias": [
             "Shooter"
           ]
         },
         {
           "nombre": "X-Men Orígenes: Lobezno",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/3826c6d3a5755d7fffc727657a525ade.jpg",
           "categorias": [
             "Acción"
           ]
@@ -835,7 +842,7 @@
         },
         {
           "nombre": "Sonic Unleashed",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/b80c0932cb6f7be27c8d37b4c847a8bd.jpg",
           "categorias": [
             "Plataformas",
             "Acción"
@@ -843,14 +850,14 @@
         },
         {
           "nombre": "Need for Speed: ProStreet",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/b018c185922d15892813095e6205283a.jpg",
           "categorias": [
             "Carreras"
           ]
         },
         {
           "nombre": "Transformers: Dark of the Moon",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/86c0642135bc64806f5105547c052fc9.jpg",
           "categorias": [
             "Shooter"
           ]
