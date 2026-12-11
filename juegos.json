@@ -5,7 +5,7 @@
       "juegos": [
         {
           "nombre": "Crash of the Titans",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/9/98/Crash_of_the_Titans_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/0d5f8114b9a1fd685c1868ab97554061.jpg",
           "categorias": [
             "Acción",
             "Plataformas"
@@ -13,7 +13,7 @@
         },
         {
           "nombre": "Crash: Mind Over Mutant",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/b/b2/Crash_-_Mind_over_Mutant_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/067e75be34dea13d6da59b7522a33189.jpg",
           "categorias": [
             "Acción",
             "Plataformas"
@@ -21,14 +21,14 @@
         },
         {
           "nombre": "Dogz",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/7/78/Dogz_GBA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/d58fb1972483e18640b4a070526b3d28.png",
           "categorias": [
             "Simulación"
           ]
         },
         {
           "nombre": "Los Simpsons: El videojuego",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/a2/The_Simpsons_Game_XBOX_360_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/fb6625ff9a4275e9998b9a713f2d37a4.jpg",
           "categorias": [
             "Acción",
             "Plataformas"
@@ -36,28 +36,28 @@
         },
         {
           "nombre": "Mario Kart DS",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/8/86/Mario_Kart_DS_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/0a5f9938004045cda55fbb95854c8b0f.jpg",
           "categorias": [
             "Carreras"
           ]
         },
         {
           "nombre": "New Super Mario Bros.",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/d/db/NewSuperMarioBrothers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/837091d2d50632784e10d1cf0dddc0a7.jpg",
           "categorias": [
             "Plataformas"
           ]
         },
         {
           "nombre": "Nintendogs",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/8/82/Dalmatianfriends.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/1973d7f94b2a9851c402a2e38e6ec137.png",
           "categorias": [
             "Simulación"
           ]
         },
         {
           "nombre": "La leyenda de Spyro: La noche eterna",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/2/26/Eternal_Night.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/15f14b48faf186d9e312ab99f6db16fa.jpg",
           "categorias": [
             "Acción",
             "Plataformas"
@@ -65,7 +65,7 @@
         },
         {
           "nombre": "Super Mario 64 DS",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/1/12/Super_Mario_64_DS_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/1fdd1dd6d0b51f6aa513d7973082408b.jpg",
           "categorias": [
             "Plataformas",
             "Aventura"
@@ -73,7 +73,7 @@
         },
         {
           "nombre": "Pokémon Edición Negra",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/e/e1/Pokemon_Black_Box_Artwork.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/1cf9d871f274cebbb2228a070d2ce281.jpg",
           "categorias": [
             "RPG",
             "Aventura"
@@ -81,21 +81,21 @@
         },
         {
           "nombre": "Mario Party DS",
-          "imagen": "https://m.media-amazon.com/images/I/81h7uE+PIwL.jpg",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/e0a6df6c86214e12fbf63e94c84c270b.png",
           "categorias": [
             "Fiesta"
           ]
         },
         {
           "nombre": "Transformers: The Game - Autobots",
-          "imagen": "https://media.vandal.net/m/6549/20078704348_1.jpg",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/0854e096aa2d1117a35316622abe4213.png",
           "categorias": [
             "Acción"
           ]
         },
         {
           "nombre": "Transformers: The Game - Decepticons",
-          "imagen": "https://m.media-amazon.com/images/I/51feVrc2sXL._AC_UF1000,1000_QL80_.jpg",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/a4b08ac9f1ccc11f5c2bb96952d7beaa.png",
           "categorias": [
             "Acción"
           ]
@@ -107,7 +107,7 @@
       "juegos": [
         {
           "nombre": "The Legend of Zelda: Ocarina of Time 3D",
-          "imagen": "https://m.media-amazon.com/images/I/716cMRATF9L._AC_UF894,1000_QL80_.jpg",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/301cae5c3f76cd24b4d0485949946fa8.jpg",
           "categorias": [
             "Aventura",
             "Acción"
@@ -120,7 +120,7 @@
       "juegos": [
         {
           "nombre": "Assassin's Creed: Bloodlines",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/717eaaaffd04f3ff57d4caad755c5049.jpg",
           "categorias": [
             "Acción",
             "Aventura",
@@ -129,7 +129,7 @@
         },
         {
           "nombre": "Daxter",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/ba9cf84324f7ab0f1874f429a8de0948.jpg",
           "categorias": [
             "Plataformas",
             "Acción"
@@ -137,7 +137,7 @@
         },
         {
           "nombre": "Dissidia Final Fantasy",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/3609f52cd3743cdad73839601fbe6535.jpg",
           "categorias": [
             "Lucha",
             "RPG"
@@ -145,14 +145,14 @@
         },
         {
           "nombre": "Dragon Ball Z: Shin Budokai",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/61170dd37765bf9bee70ec952a5170b0.jpg",
           "categorias": [
             "Lucha"
           ]
         },
         {
           "nombre": "Crisis Core: Final Fantasy VII",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/07eac80333f7fdcc1ef45c75d3d9b7ba.jpg",
           "categorias": [
             "RPG",
             "Acción"
@@ -160,7 +160,7 @@
         },
         {
           "nombre": "Grand Theft Auto: Liberty City Stories",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/6ba32142b6b23ecd32a4c0aff11c2c41.jpg",
           "categorias": [
             "Acción",
             "Mundo abierto"
@@ -168,7 +168,7 @@
         },
         {
           "nombre": "Grand Theft Auto: Vice City Stories",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/c8aa48a3667e7a29486f3f978b0e0279.jpg",
           "categorias": [
             "Acción",
             "Mundo abierto"
@@ -176,7 +176,7 @@
         },
         {
           "nombre": "Invizimals: La otra dimensión",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/f105133cf6a5a4d472083df9fc2d4024.jpg",
           "categorias": [
             "Aventura",
             "Estrategia"
@@ -184,7 +184,7 @@
         },
         {
           "nombre": "Kingdom Hearts: Birth by Sleep",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/7c81ce80d0bcb49c342fd63455839750.jpg",
           "categorias": [
             "RPG",
             "Acción"
@@ -192,14 +192,14 @@
         },
         {
           "nombre": "LittleBigPlanet",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/88ea6853bba87f275836597bc9be0b3a.jpg",
           "categorias": [
             "Plataformas"
           ]
         },
         {
           "nombre": "LocoRoco",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/60ee359582a2c4a96c99ce202b939161.jpg",
           "categorias": [
             "Plataformas",
             "Puzle"
@@ -207,7 +207,7 @@
         },
         {
           "nombre": "Los Simpsons: El videojuego",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/df5ffddf7952e45a242c550a389dfb0b.jpg",
           "categorias": [
             "Acción",
             "Plataformas"
@@ -215,7 +215,7 @@
         },
         {
           "nombre": "MediEvil Resurrection",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/b24ba39b66b1201a1bd4ccca14555322.jpg",
           "categorias": [
             "Acción",
             "Aventura"
@@ -230,36 +230,36 @@
         },
         {
           "nombre": "Shrek Smash n' Crash Racing",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/ae/Shrek_Smash_n_Crash_Racing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/eb34af4ce823816fb07be4c925656a10.jpg",
           "categorias": [
             "Carreras"
           ]
         },
         {
-          "nombre": "Street Fighter",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/6/6c/Street_Fighter_game_flyer.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "nombre": "Street Fighter Alpha 3 Max",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/feb204db76671510e2efa921ee3dd11e.jpg",
           "categorias": [
             "Lucha"
           ]
         },
         {
           "nombre": "Tortugas Ninja",
-          "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Arcade-20071020-a.jpg/960px-Arcade-20071020-a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/7eaa7c67117376b607e146307eae3312.jpg",
           "categorias": [
             "Acción",
             "Plataformas"
           ]
         },
         {
-          "nombre": "Los Sims",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/2/22/The_Sims_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "nombre": "Los Sims 2",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/bcbb9eef20c0909351e6c80ae326a3a9.png",
           "categorias": [
             "Simulación"
           ]
         },
         {
           "nombre": "God of War: Chains of Olympus",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/3/3a/God_of_War_Chains_of_Olympus_NA_version_front_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/63719b0a1928ddc9f968cb69bffe2f81.jpg",
           "categorias": [
             "Acción",
             "Aventura"
@@ -409,7 +409,7 @@
           ]
         },
         {
-          "nombre": "Transformers: Revenge of the Fallen",
+          "nombre": ": Revenge of the Fallen",
           "imagen": "",
           "categorias": [
             "Acción"
@@ -417,7 +417,7 @@
         },
         {
           "nombre": "Transformers: The Game",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/ef6c84ac469cc5c9e34c56f18531b7d7.jpg",
           "categorias": [
             "Acción"
           ]
@@ -821,7 +821,7 @@
         },
         {
           "nombre": "Transformers: The Game",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/ef6c84ac469cc5c9e34c56f18531b7d7.jpg",
           "categorias": [
             "Acción"
           ]
@@ -2879,7 +2879,7 @@
         },
         {
           "nombre": "Yakuza 3",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/6/6d/Yakuza3_boxart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/200dac7656639dfdba803ba9174406d9.jpg",
           "categorias": [
             "Acción",
             "Lucha"
@@ -2887,7 +2887,7 @@
         },
         {
           "nombre": "Yakuza 4",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/b/bf/Yakuza_4_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/12e8c2b204f559d24f73b326f4962b72.jpg",
           "categorias": [
             "Acción",
             "Lucha"
