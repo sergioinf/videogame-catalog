@@ -125,7 +125,11 @@ function pintar() {
 
 fetch('juegos.json')
   .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(json => { datos = json.plataformas; pintar(); })
+  .then(json => {
+    datos = json.plataformas;
+    datos.forEach(p => p.juegos.sort((x, y) => x.nombre.localeCompare(y.nombre, 'es', { numeric: true })));
+    pintar();
+  })
   .catch(e => $('contenido').textContent = 'No se pudo cargar juegos.json: ' + e.message);
 </script>
 </body>
