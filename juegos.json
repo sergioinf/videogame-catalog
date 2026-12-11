@@ -1,16 +1,3027 @@
 {
   "plataformas": [
     {
-      "nombre": "Game Boy Advance",
+      "nombre": "NDS",
       "juegos": [
-        { "nombre": "Juego de ejemplo 1", "imagen": "img/juego1.jpg", "categorias": ["Plataformas", "Aventura"] },
-        { "nombre": "Juego de ejemplo 2", "imagen": "img/juego2.jpg", "categorias": ["RPG"] }
+        {
+          "nombre": "Crash of the Titans",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/9/98/Crash_of_the_Titans_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Crash: Mind Over Mutant",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/b/b2/Crash_-_Mind_over_Mutant_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Dogz",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/7/78/Dogz_GBA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Simulación"
+          ]
+        },
+        {
+          "nombre": "Los Simpsons: El videojuego",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/a2/The_Simpsons_Game_XBOX_360_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Mario Kart DS",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/8/86/Mario_Kart_DS_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Carreras"
+          ]
+        },
+        {
+          "nombre": "New Super Mario Bros.",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/d/db/NewSuperMarioBrothers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Nintendogs",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/8/82/Dalmatianfriends.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Simulación"
+          ]
+        },
+        {
+          "nombre": "La leyenda de Spyro: La noche eterna",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/2/26/Eternal_Night.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Super Mario 64 DS",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/1/12/Super_Mario_64_DS_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Plataformas",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Pokémon Edición Negra",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/e/e1/Pokemon_Black_Box_Artwork.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "RPG",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Mario Party DS",
+          "imagen": "",
+          "categorias": [
+            "Fiesta"
+          ]
+        },
+        {
+          "nombre": "Transformers: The Game - Autobots",
+          "imagen": "",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Transformers: The Game - Decepticons",
+          "imagen": "",
+          "categorias": [
+            "Acción"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "N3DS",
+      "juegos": [
+        {
+          "nombre": "The Legend of Zelda: Ocarina of Time 3D",
+          "imagen": "",
+          "categorias": [
+            "Aventura",
+            "Acción"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "PSP",
+      "juegos": [
+        {
+          "nombre": "Assassin's Creed: Bloodlines",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Sigilo"
+          ]
+        },
+        {
+          "nombre": "Daxter",
+          "imagen": "",
+          "categorias": [
+            "Plataformas",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Dissidia Final Fantasy",
+          "imagen": "",
+          "categorias": [
+            "Lucha",
+            "RPG"
+          ]
+        },
+        {
+          "nombre": "Dragon Ball Z: Shin Budokai",
+          "imagen": "",
+          "categorias": [
+            "Lucha"
+          ]
+        },
+        {
+          "nombre": "Crisis Core: Final Fantasy VII",
+          "imagen": "",
+          "categorias": [
+            "RPG",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Grand Theft Auto: Liberty City Stories",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Grand Theft Auto: Vice City Stories",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Invizimals: La otra dimensión",
+          "imagen": "",
+          "categorias": [
+            "Aventura",
+            "Estrategia"
+          ]
+        },
+        {
+          "nombre": "Kingdom Hearts: Birth by Sleep",
+          "imagen": "",
+          "categorias": [
+            "RPG",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "LittleBigPlanet",
+          "imagen": "",
+          "categorias": [
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "LocoRoco",
+          "imagen": "",
+          "categorias": [
+            "Plataformas",
+            "Puzle"
+          ]
+        },
+        {
+          "nombre": "Los Simpsons: El videojuego",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "MediEvil Resurrection",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Pro Evolution Soccer 2005",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/1/11/Pro_Evolution_Soccer_5_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Deportes"
+          ]
+        },
+        {
+          "nombre": "Shrek Smash n' Crash Racing",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/ae/Shrek_Smash_n_Crash_Racing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Carreras"
+          ]
+        },
+        {
+          "nombre": "Street Fighter",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/6/6c/Street_Fighter_game_flyer.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Lucha"
+          ]
+        },
+        {
+          "nombre": "Tortugas Ninja",
+          "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Arcade-20071020-a.jpg/960px-Arcade-20071020-a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "categorias": [
+            "Acción",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Los Sims",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/2/22/The_Sims_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Simulación"
+          ]
+        },
+        {
+          "nombre": "God of War: Chains of Olympus",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/3/3a/God_of_War_Chains_of_Olympus_NA_version_front_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "PS2",
+      "juegos": [
+        {
+          "nombre": "Call of Duty: World at War - Final Fronts",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/aa/Final_Fronts_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Cars",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/c/ce/Cars_%28video_game%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Carreras"
+          ]
+        },
+        {
+          "nombre": "Crash Tag Team Racing",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/5/52/TagTeamCover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Carreras",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Dragon Ball Z: Budokai Tenkaichi 3",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/c/c5/Dragon_Ball_Z_Budokai_Tenkaichi.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Lucha"
+          ]
+        },
+        {
+          "nombre": "EyeToy: Play Sports",
+          "imagen": "",
+          "categorias": [
+            "Deportes",
+            "Fiesta"
+          ]
+        },
+        {
+          "nombre": "Final Fantasy X",
+          "imagen": "",
+          "categorias": [
+            "RPG"
+          ]
+        },
+        {
+          "nombre": "Formula One 06",
+          "imagen": "",
+          "categorias": [
+            "Carreras",
+            "Deportes"
+          ]
+        },
+        {
+          "nombre": "Iron Man",
+          "imagen": "",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Kingdom Hearts",
+          "imagen": "",
+          "categorias": [
+            "RPG",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Kingdom Hearts II",
+          "imagen": "",
+          "categorias": [
+            "RPG",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Kung Fu Panda",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Monster House",
+          "imagen": "",
+          "categorias": [
+            "Aventura",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Need for Speed: Most Wanted",
+          "imagen": "",
+          "categorias": [
+            "Carreras",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Need for Speed: Underground 2",
+          "imagen": "",
+          "categorias": [
+            "Carreras",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Rayman Raving Rabbids",
+          "imagen": "",
+          "categorias": [
+            "Fiesta"
+          ]
+        },
+        {
+          "nombre": "Shadow of the Colossus",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Shrek Tercero",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Sonic Unleashed",
+          "imagen": "",
+          "categorias": [
+            "Plataformas",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Transformers: Revenge of the Fallen",
+          "imagen": "",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Transformers: The Game",
+          "imagen": "",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "WALL-E",
+          "imagen": "",
+          "categorias": [
+            "Plataformas",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "WRC: Rally Evolved",
+          "imagen": "",
+          "categorias": [
+            "Carreras"
+          ]
+        },
+        {
+          "nombre": "ZooCube",
+          "imagen": "",
+          "categorias": [
+            "Puzle"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "PS3",
+      "juegos": [
+        {
+          "nombre": "Assassin's Creed",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Sigilo",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Assassin's Creed II",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Sigilo",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Assassin's Creed III",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Sigilo",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Assassin's Creed IV: Black Flag",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Sigilo",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Assassin's Creed: La Hermandad",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Sigilo",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Assassin's Creed: Revelations",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Sigilo"
+          ]
+        },
+        {
+          "nombre": "Batman: Arkham Origins",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Sigilo"
+          ]
+        },
+        {
+          "nombre": "BioShock",
+          "imagen": "",
+          "categorias": [
+            "Shooter",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "BlazBlue",
+          "imagen": "",
+          "categorias": [
+            "Lucha"
+          ]
+        },
+        {
+          "nombre": "Bolt",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Call of Duty: Black Ops",
+          "imagen": "",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Call of Duty: Black Ops II",
+          "imagen": "",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Call of Duty 4: Modern Warfare",
+          "imagen": "",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Call of Duty: Modern Warfare 2",
+          "imagen": "",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Call of Duty: Modern Warfare 3",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/b/bf/Call_of_Duty_Modern_Warfare_3_box_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Demon's Souls",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/9/91/Demon%27s_Souls_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "RPG",
+            "Soulslike"
+          ]
+        },
+        {
+          "nombre": "Dragon Ball: Raging Blast",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/d/d5/Dragon_Ball_Raging_Blast.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Lucha"
+          ]
+        },
+        {
+          "nombre": "EyePet",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/0/0e/EyePet_Box.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Simulación"
+          ]
+        },
+        {
+          "nombre": "Formula One Championship Edition",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/d/d3/Formula_One_Championship_Edition.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Carreras",
+            "Deportes"
+          ]
+        },
+        {
+          "nombre": "Gran Turismo 5",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/8/8b/GT5-boxart-final-EU.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Carreras",
+            "Simulación"
+          ]
+        },
+        {
+          "nombre": "inFamous",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/2/2b/Infamous-cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "inFamous 2",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/d/db/Infamous_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Killzone 3",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/9/91/Killzone_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "LittleBigPlanet",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/c/c1/LittleBigPlanetOfficialUKBoxArt.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Lost Planet 2",
+          "imagen": "",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Midnight Club: Los Angeles",
+          "imagen": "",
+          "categorias": [
+            "Carreras",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "ModNation Racers",
+          "imagen": "",
+          "categorias": [
+            "Carreras"
+          ]
+        },
+        {
+          "nombre": "MotoGP 08",
+          "imagen": "",
+          "categorias": [
+            "Carreras",
+            "Deportes"
+          ]
+        },
+        {
+          "nombre": "MotorStorm: Pacific Rift",
+          "imagen": "",
+          "categorias": [
+            "Carreras"
+          ]
+        },
+        {
+          "nombre": "Need for Speed: Shift",
+          "imagen": "",
+          "categorias": [
+            "Carreras"
+          ]
+        },
+        {
+          "nombre": "Piratas del Caribe: En el fin del mundo",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Planet 51",
+          "imagen": "",
+          "categorias": [
+            "Aventura",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Red Dead Redemption",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Sonic Generations",
+          "imagen": "",
+          "categorias": [
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Spider-Man: El reino de las sombras",
+          "imagen": "",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "The Elder Scrolls V: Skyrim",
+          "imagen": "",
+          "categorias": [
+            "RPG",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "The Last of Us",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Supervivencia"
+          ]
+        },
+        {
+          "nombre": "The Shoot",
+          "imagen": "",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Tomb Raider: Anniversary",
+          "imagen": "",
+          "categorias": [
+            "Aventura",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Tomb Raider: Legend",
+          "imagen": "",
+          "categorias": [
+            "Aventura",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Tomb Raider: Underworld",
+          "imagen": "",
+          "categorias": [
+            "Aventura",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Toy Story 3: El videojuego",
+          "imagen": "",
+          "categorias": [
+            "Plataformas",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "TRON: Evolution",
+          "imagen": "",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Uncharted 2: El reino de los ladrones",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Uncharted 3: La traición de Drake",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Vanquish",
+          "imagen": "",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "X-Men Orígenes: Lobezno",
+          "imagen": "",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Transformers: The Game",
+          "imagen": "",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Transformers: La venganza de los caídos",
+          "imagen": "",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Sonic Unleashed",
+          "imagen": "",
+          "categorias": [
+            "Plataformas",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Need for Speed: ProStreet",
+          "imagen": "",
+          "categorias": [
+            "Carreras"
+          ]
+        },
+        {
+          "nombre": "Transformers: Dark of the Moon",
+          "imagen": "",
+          "categorias": [
+            "Shooter"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "PS Vita",
+      "juegos": [
+        {
+          "nombre": "Hotline Miami",
+          "imagen": "",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "LittleBigPlanet PS Vita",
+          "imagen": "",
+          "categorias": [
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "God of War",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "God of War II",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "PS4",
+      "juegos": [
+        {
+          "nombre": "Oddworld: New 'n' Tasty",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/314660/library_600x900.jpg",
+          "categorias": [
+            "Plataformas",
+            "Puzle"
+          ]
+        },
+        {
+          "nombre": "Assassin's Creed IV: Freedom Cry",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/3/3d/FreedomCry.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Sigilo"
+          ]
+        },
+        {
+          "nombre": "Batman: Arkham Knight",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/208650/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Bloodborne",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/6/68/Bloodborne_Cover_Wallpaper.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "RPG",
+            "Soulslike"
+          ]
+        },
+        {
+          "nombre": "Driveclub",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/6/6f/Driveclub_box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Carreras"
+          ]
+        },
+        {
+          "nombre": "God of War (2018)",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/a7/God_of_War_4_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "God of War III Remastered",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/8/8b/God_of_War_III_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "God of War Ragnarök",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/2322010/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "RPG"
+          ]
+        },
+        {
+          "nombre": "inFamous Second Son",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/3/34/Infamous_second_son_boxart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Journey",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/638230/library_600x900.jpg",
+          "categorias": [
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Just Dance 2017",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/ab/Just_Dance_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Música y baile",
+            "Fiesta"
+          ]
+        },
+        {
+          "nombre": "Just Dance 2020",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/4/4e/Just_Dance_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Música y baile",
+            "Fiesta"
+          ]
+        },
+        {
+          "nombre": "Just Dance 2021",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/af/Just_Dance_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Música y baile",
+            "Fiesta"
+          ]
+        },
+        {
+          "nombre": "Kingdom Hearts HD 1.5 + 2.5 Remix",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/1/19/KH_HD_2.5_ReMIX_NA_Boxart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "RPG",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Kingdom Hearts HD 2.8 Final Chapter Prologue",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/2552440/library_600x900.jpg",
+          "categorias": [
+            "RPG",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Kingdom Hearts III",
+          "imagen": "",
+          "categorias": [
+            "RPG",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "LittleBigPlanet 3",
+          "imagen": "",
+          "categorias": [
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "MediEvil (2019)",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Need for Speed Heat",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1222680/library_600x900.jpg",
+          "categorias": [
+            "Carreras",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "NieR: Automata",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/524220/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "RPG"
+          ]
+        },
+        {
+          "nombre": "NieR Replicant",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "RPG"
+          ]
+        },
+        {
+          "nombre": "Ratchet & Clank (2016)",
+          "imagen": "",
+          "categorias": [
+            "Plataformas",
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Shadow of the Colossus (2018)",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/a4/ShadowOfTheColossus2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Marvel's Spider-Man",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/e/e1/Spider-Man_PS4_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "The Last Guardian",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/2/25/The_Last_Guardian_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Aventura",
+            "Puzle"
+          ]
+        },
+        {
+          "nombre": "The Last of Us Parte II",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/4/4f/TLOU_P2_Box_Art_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Supervivencia"
+          ]
+        },
+        {
+          "nombre": "Titanfall 2",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1237970/library_600x900.jpg",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Uncharted 2: El reino de los ladrones",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/7/7b/Uncharted_2_box_artwork.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Uncharted 3: La traición de Drake",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/0/02/Uncharted_3_Boxart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Uncharted 4: El desenlace del ladrón",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/1/1a/Uncharted_4_box_artwork.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Uncharted: El tesoro de Drake",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/5/5b/Uncharted_Drake%27s_Fortune.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Uncharted: El legado perdido",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/8/85/Uncharted_The_Lost_Legacy_box_artwork_%28fair_use%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "PS5",
+      "juegos": [
+        {
+          "nombre": "Astro Bot",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/a9/Astro_Bot_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Astro's Playroom",
+          "imagen": "",
+          "categorias": [
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Ghost of Tsushima + Isla Iki",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Sigilo",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Gran Turismo 7",
+          "imagen": "",
+          "categorias": [
+            "Carreras",
+            "Simulación"
+          ]
+        },
+        {
+          "nombre": "Need for Speed Unbound",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1846380/library_600x900.jpg",
+          "categorias": [
+            "Carreras",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Resident Evil 4 (2023)",
+          "imagen": "",
+          "categorias": [
+            "Terror",
+            "Shooter",
+            "Supervivencia"
+          ]
+        },
+        {
+          "nombre": "Marvel's Spider-Man: Miles Morales",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1817190/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Marvel's Spider-Man Remastered",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1817070/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Ratchet & Clank: Una dimensión aparte",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1895880/library_600x900.jpg",
+          "categorias": [
+            "Plataformas",
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Final Fantasy VII Remake",
+          "imagen": "",
+          "categorias": [
+            "RPG",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Final Fantasy VII Remake: Intermission",
+          "imagen": "",
+          "categorias": [
+            "RPG",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Final Fantasy X",
+          "imagen": "",
+          "categorias": [
+            "RPG"
+          ]
+        }
       ]
     },
     {
       "nombre": "PC",
       "juegos": [
-        { "nombre": "Juego de ejemplo 3", "imagen": "img/juego3.jpg", "categorias": ["RPG", "Aventura"] }
+        {
+          "nombre": "A Plague Tale: Innocence",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/752590/library_600x900.jpg",
+          "categorias": [
+            "Aventura",
+            "Sigilo"
+          ]
+        },
+        {
+          "nombre": "Alien: Isolation",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/214490/library_600x900.jpg",
+          "categorias": [
+            "Terror",
+            "Sigilo",
+            "Supervivencia"
+          ]
+        },
+        {
+          "nombre": "Assassin's Creed Liberation",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/e/e1/Assassin%27s_Creed_III_Liberation_Cover_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Sigilo"
+          ]
+        },
+        {
+          "nombre": "Assassin's Creed Odyssey + DLCs",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/812140/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "RPG",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Assassin's Creed Origins",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/582160/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "RPG",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Assassin's Creed Rogue",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/311560/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Assassin's Creed Syndicate",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/368500/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Assassin's Creed Unity",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/289650/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Sigilo",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Assassin's Creed Valhalla + DLCs",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/2208920/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "RPG",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Atomic Owl",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/2228490/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Plataformas",
+            "Roguelike"
+          ]
+        },
+        {
+          "nombre": "Batman: Arkham Asylum",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/4/42/Batman_Arkham_Asylum_Videogame_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Sigilo"
+          ]
+        },
+        {
+          "nombre": "Batman: Arkham City",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/0/00/Batman_Arkham_City_Game_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Sigilo",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "BattleBlock Theater",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/238460/library_600x900.jpg",
+          "categorias": [
+            "Plataformas",
+            "Fiesta"
+          ]
+        },
+        {
+          "nombre": "Battlefield 3",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1238820/library_600x900.jpg",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Battlefield 4",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1238860/library_600x900.jpg",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Bayonetta",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/460790/library_600x900.jpg",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "BioShock",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/8/86/Bioshock_series.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "BioShock 2",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/8850/library_600x900.jpg",
+          "categorias": [
+            "Shooter",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "BioShock Infinite",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/a3/Official_cover_art_for_Bioshock_Infinite.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Blasphemous",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/774361/library_600x900.jpg",
+          "categorias": [
+            "Metroidvania",
+            "Soulslike"
+          ]
+        },
+        {
+          "nombre": "Blasphemous 2",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/2114740/library_600x900.jpg",
+          "categorias": [
+            "Metroidvania",
+            "Soulslike"
+          ]
+        },
+        {
+          "nombre": "Blasphemous 2: The Third Sin",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/3/3c/Blasphemous_2_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Metroidvania",
+            "Soulslike"
+          ]
+        },
+        {
+          "nombre": "Breathedge",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/738520/library_600x900.jpg",
+          "categorias": [
+            "Supervivencia",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Call of Duty: Black Ops 6",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/c/c9/Call_of_Duty_Black_Ops_6_Key_Art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Call of Duty: WWII",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/476600/library_600x900.jpg",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Call of Duty: Advanced Warfare",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/3/3b/Advanced_Warfare.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Call of Duty: Black Ops III",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/311210/library_600x900.jpg",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Call of Duty: Black Ops 4",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/1/1c/Call_of_Duty_Black_Ops_4_official_box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Call of Duty: Black Ops Cold War",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1985810/library_600x900.jpg",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Call of Duty: Modern Warfare II (2022)",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/4/4a/Call_of_Duty_Modern_Warfare_II_Key_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Call of Duty: Modern Warfare (2019)",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/1/1f/Call_of_Duty_Modern_Warfare_%282019%29_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Call of Duty: World at War",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/10090/library_600x900.jpg",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Call of Juarez: Gunslinger",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/204450/library_600x900.jpg",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Carrion",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/953490/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Metroidvania"
+          ]
+        },
+        {
+          "nombre": "Castle Crashers",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/204360/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Lucha"
+          ]
+        },
+        {
+          "nombre": "Chivalry: Medieval Warfare",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/219640/library_600x900.jpg",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Cities: Skylines",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/255710/library_600x900.jpg",
+          "categorias": [
+            "Simulación",
+            "Estrategia"
+          ]
+        },
+        {
+          "nombre": "Crash Bandicoot N. Sane Trilogy",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/731490/library_600x900.jpg",
+          "categorias": [
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Crysis",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/e/e9/Crysis_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Crysis 2",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/a1/Crysis_2_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Crysis 3",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/2/20/Crysis_3_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Crysis Warhead",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/17330/library_600x900.jpg",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Cult of the Lamb",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1313140/library_600x900.jpg",
+          "categorias": [
+            "Roguelike",
+            "Simulación"
+          ]
+        },
+        {
+          "nombre": "Cyberpunk 2077",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/library_600x900.jpg",
+          "categorias": [
+            "RPG",
+            "Shooter",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Dark Souls + DLC",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/8/8d/Dark_Souls_Cover_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "RPG",
+            "Soulslike"
+          ]
+        },
+        {
+          "nombre": "Dark Souls II + DLC",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/236430/library_600x900.jpg",
+          "categorias": [
+            "RPG",
+            "Soulslike"
+          ]
+        },
+        {
+          "nombre": "Dark Souls III + DLC",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/374320/library_600x900.jpg",
+          "categorias": [
+            "RPG",
+            "Soulslike"
+          ]
+        },
+        {
+          "nombre": "Darkest Dungeon",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/262060/library_600x900.jpg",
+          "categorias": [
+            "RPG",
+            "Estrategia",
+            "Roguelike"
+          ]
+        },
+        {
+          "nombre": "Darksiders",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/50620/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Darksiders II",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/5/5c/DarksidersII.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "RPG"
+          ]
+        },
+        {
+          "nombre": "Darksiders III",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/606280/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Soulslike"
+          ]
+        },
+        {
+          "nombre": "Deadlight",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/211400/library_600x900.jpg",
+          "categorias": [
+            "Plataformas",
+            "Supervivencia"
+          ]
+        },
+        {
+          "nombre": "Deathloop",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1252330/library_600x900.jpg",
+          "categorias": [
+            "Shooter",
+            "Sigilo"
+          ]
+        },
+        {
+          "nombre": "Definitely Not Fried Chicken",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1036240/library_600x900.jpg",
+          "categorias": [
+            "Simulación",
+            "Estrategia"
+          ]
+        },
+        {
+          "nombre": "Devil May Cry",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/1/1e/DMC1FrontCover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Devil May Cry 2",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/b/b0/DMC2FrontCover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Devil May Cry 3",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/1/1e/DMC1FrontCover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Devil May Cry 4",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/b/bb/DMC4COVER.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Devil May Cry 5",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/601150/library_600x900.jpg",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Dishonored",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/205100/library_600x900.jpg",
+          "categorias": [
+            "Sigilo",
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Dishonored 2",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/403640/library_600x900.jpg",
+          "categorias": [
+            "Sigilo",
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "DmC: Devil May Cry",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/220440/library_600x900.jpg",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Do Not Feed the Monkeys",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/658850/library_600x900.jpg",
+          "categorias": [
+            "Simulación",
+            "Puzle"
+          ]
+        },
+        {
+          "nombre": "Doom (2016)",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/2/28/Doom_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Doom Eternal",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/782330/library_600x900.jpg",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Dredge",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1562430/library_600x900.jpg",
+          "categorias": [
+            "Aventura",
+            "Terror"
+          ]
+        },
+        {
+          "nombre": "Dying Light",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/239140/library_600x900.jpg",
+          "categorias": [
+            "Terror",
+            "Supervivencia",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Elden Ring",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/library_600x900.jpg",
+          "categorias": [
+            "RPG",
+            "Soulslike",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Elden Ring Nightreign",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/2622380/library_600x900.jpg",
+          "categorias": [
+            "RPG",
+            "Soulslike",
+            "Roguelike"
+          ]
+        },
+        {
+          "nombre": "Elden Ring: Shadow of the Erdtree",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/d/de/Elden-Ring-Shadow-of-the-Erdtree-cover-art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "RPG",
+            "Soulslike",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Enderal: Forgotten Stories",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/933480/library_600x900.jpg",
+          "categorias": [
+            "RPG",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Euro Truck Simulator 2",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/227300/library_600x900.jpg",
+          "categorias": [
+            "Simulación"
+          ]
+        },
+        {
+          "nombre": "Evolve",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/1/11/Evolve_Box_Art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Fallout 3 + DLCs",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/22300/library_600x900.jpg",
+          "categorias": [
+            "RPG",
+            "Shooter",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Fallout 4 + DLCs",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/377160/library_600x900.jpg",
+          "categorias": [
+            "RPG",
+            "Shooter",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Fallout: New Vegas + DLCs",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/22380/library_600x900.jpg",
+          "categorias": [
+            "RPG",
+            "Shooter",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Far Cry 3",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/220240/library_600x900.jpg",
+          "categorias": [
+            "Shooter",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Far Cry 4",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/298110/library_600x900.jpg",
+          "categorias": [
+            "Shooter",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Far Cry 5",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/552520/library_600x900.jpg",
+          "categorias": [
+            "Shooter",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Far Cry 3: Blood Dragon",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/6/67/FC3_Blood_Dragon_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Far Cry Primal",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/371660/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Supervivencia",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Final Fantasy VII",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/c/c2/Final_Fantasy_VII_Box_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "RPG"
+          ]
+        },
+        {
+          "nombre": "FlatOut 2",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/2990/library_600x900.jpg",
+          "categorias": [
+            "Carreras"
+          ]
+        },
+        {
+          "nombre": "For Honor",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/304390/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Lucha"
+          ]
+        },
+        {
+          "nombre": "Forager",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/751780/library_600x900.jpg",
+          "categorias": [
+            "Aventura",
+            "Supervivencia"
+          ]
+        },
+        {
+          "nombre": "Frostpunk",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/323190/library_600x900.jpg",
+          "categorias": [
+            "Estrategia",
+            "Supervivencia"
+          ]
+        },
+        {
+          "nombre": "Garry's Mod",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/4000/library_600x900.jpg",
+          "categorias": [
+            "Simulación"
+          ]
+        },
+        {
+          "nombre": "Ghostrunner",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1139900/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Ghostrunner 2",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/2144740/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Goat Simulator",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/265930/library_600x900.jpg",
+          "categorias": [
+            "Simulación"
+          ]
+        },
+        {
+          "nombre": "Grand Theft Auto V",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Grand Theft Auto: San Andreas",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/c/c4/GTASABOX.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Green Hell",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/815370/library_600x900.jpg",
+          "categorias": [
+            "Supervivencia"
+          ]
+        },
+        {
+          "nombre": "Grow Home",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/1/1a/Grow_home_box_art%2C_Feb_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Plataformas",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Grow Up",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/0/0a/Grow_up_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Plataformas",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Guacamelee!",
+          "imagen": "https://upload.wikimedia.org/wikipedia/commons/5/54/Guacamelee%21_STCE_box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Metroidvania",
+            "Lucha"
+          ]
+        },
+        {
+          "nombre": "Hades",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1145360/library_600x900.jpg",
+          "categorias": [
+            "Roguelike",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Hellblade: Senua's Sacrifice",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/414340/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Terror"
+          ]
+        },
+        {
+          "nombre": "Hello Neighbor",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/521890/library_600x900.jpg",
+          "categorias": [
+            "Terror",
+            "Sigilo",
+            "Puzle"
+          ]
+        },
+        {
+          "nombre": "High on Life",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1583230/library_600x900.jpg",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Hitman: Absolution",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/203140/library_600x900.jpg",
+          "categorias": [
+            "Sigilo"
+          ]
+        },
+        {
+          "nombre": "Hollow Knight",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/367520/library_600x900.jpg",
+          "categorias": [
+            "Metroidvania",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Horizon Zero Dawn",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/3/3e/Horizon_Zero_Dawn_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "RPG",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Inscryption",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1092790/library_600x900.jpg",
+          "categorias": [
+            "Roguelike",
+            "Puzle",
+            "Terror"
+          ]
+        },
+        {
+          "nombre": "Islanders",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1046030/library_600x900.jpg",
+          "categorias": [
+            "Estrategia",
+            "Puzle"
+          ]
+        },
+        {
+          "nombre": "It Takes Two",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1426210/library_600x900.jpg",
+          "categorias": [
+            "Plataformas",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Journey to the Savage Planet",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/973810/library_600x900.jpg",
+          "categorias": [
+            "Aventura",
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Jurassic World Evolution",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/648350/library_600x900.jpg",
+          "categorias": [
+            "Simulación"
+          ]
+        },
+        {
+          "nombre": "Katana Zero",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/460950/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Kingdom Come: Deliverance",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/379430/library_600x900.jpg",
+          "categorias": [
+            "RPG",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Left 4 Dead 2",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/library_600x900.jpg",
+          "categorias": [
+            "Shooter",
+            "Terror"
+          ]
+        },
+        {
+          "nombre": "League of Legends",
+          "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/League_of_Legends_2019_vector.svg/960px-League_of_Legends_2019_vector.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "categorias": [
+            "Estrategia"
+          ]
+        },
+        {
+          "nombre": "Lethal Company",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1966720/library_600x900.jpg",
+          "categorias": [
+            "Terror",
+            "Supervivencia"
+          ]
+        },
+        {
+          "nombre": "Lifeless Planet",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/1/1a/Lifeless_Planet_European_Windows_box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Aventura",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Loop Hero",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1282730/library_600x900.jpg",
+          "categorias": [
+            "RPG",
+            "Roguelike"
+          ]
+        },
+        {
+          "nombre": "Los Sims 2",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/b/bd/The_sims_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Simulación"
+          ]
+        },
+        {
+          "nombre": "Los Sims 4",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1222670/library_600x900.jpg",
+          "categorias": [
+            "Simulación"
+          ]
+        },
+        {
+          "nombre": "Metal Gear Rising: Revengeance",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/235460/library_600x900.jpg",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Metal: Hellsinger",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1061910/library_600x900.jpg",
+          "categorias": [
+            "Shooter",
+            "Música y baile"
+          ]
+        },
+        {
+          "nombre": "Metro 2033",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/0/07/Metro_2033_Game_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter",
+            "Terror"
+          ]
+        },
+        {
+          "nombre": "Metro Exodus + DLCs",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/412020/library_600x900.jpg",
+          "categorias": [
+            "Shooter",
+            "Terror",
+            "Supervivencia"
+          ]
+        },
+        {
+          "nombre": "Metro: Last Light",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/c/c4/Metrolastlight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter",
+            "Terror"
+          ]
+        },
+        {
+          "nombre": "La Tierra Media: Sombras de Mordor",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/241930/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "RPG",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "La Tierra Media: Sombras de Guerra",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/356190/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "RPG",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Mirror's Edge",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/17410/library_600x900.jpg",
+          "categorias": [
+            "Plataformas",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Mirror's Edge Catalyst",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1233570/library_600x900.jpg",
+          "categorias": [
+            "Plataformas",
+            "Acción",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Monster Hunter Wilds",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/2246340/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "RPG"
+          ]
+        },
+        {
+          "nombre": "Monster Hunter: World",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/582010/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "RPG"
+          ]
+        },
+        {
+          "nombre": "Monster Hunter World: Iceborne",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/b/be/Monster_Hunter_World_Iceborne_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "RPG"
+          ]
+        },
+        {
+          "nombre": "Moonlighter",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/606150/library_600x900.jpg",
+          "categorias": [
+            "RPG",
+            "Roguelike",
+            "Simulación"
+          ]
+        },
+        {
+          "nombre": "Need for Speed (2015)",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/a9/Need_for_Speed_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Carreras",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Need for Speed Heat",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1222680/library_600x900.jpg",
+          "categorias": [
+            "Carreras",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Need for Speed Payback",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1262580/library_600x900.jpg",
+          "categorias": [
+            "Carreras",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Nioh",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/f/fd/Nioh_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "RPG",
+            "Soulslike"
+          ]
+        },
+        {
+          "nombre": "Ori and the Blind Forest",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/261570/library_600x900.jpg",
+          "categorias": [
+            "Metroidvania",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Outer Wilds",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/753640/library_600x900.jpg",
+          "categorias": [
+            "Aventura",
+            "Puzle"
+          ]
+        },
+        {
+          "nombre": "Outlast",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/238320/library_600x900.jpg",
+          "categorias": [
+            "Terror"
+          ]
+        },
+        {
+          "nombre": "Outlast 2",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/414700/library_600x900.jpg",
+          "categorias": [
+            "Terror"
+          ]
+        },
+        {
+          "nombre": "Outlast: Whistleblower",
+          "imagen": "",
+          "categorias": [
+            "Terror"
+          ]
+        },
+        {
+          "nombre": "Pacific Drive",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1458140/library_600x900.jpg",
+          "categorias": [
+            "Supervivencia"
+          ]
+        },
+        {
+          "nombre": "Papers, Please",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/239030/library_600x900.jpg",
+          "categorias": [
+            "Puzle",
+            "Simulación"
+          ]
+        },
+        {
+          "nombre": "Payday 2",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/218620/library_600x900.jpg",
+          "categorias": [
+            "Shooter",
+            "Sigilo"
+          ]
+        },
+        {
+          "nombre": "Portal",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/400/library_600x900.jpg",
+          "categorias": [
+            "Puzle",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Portal 2",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/620/library_600x900.jpg",
+          "categorias": [
+            "Puzle",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Prey",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/480490/library_600x900.jpg",
+          "categorias": [
+            "Shooter",
+            "Aventura",
+            "Terror"
+          ]
+        },
+        {
+          "nombre": "Propagation VR",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1363430/library_600x900.jpg",
+          "categorias": [
+            "Shooter",
+            "Terror"
+          ]
+        },
+        {
+          "nombre": "Q.U.B.E.",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/a5/Qube_game_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Puzle"
+          ]
+        },
+        {
+          "nombre": "R.E.P.O.",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/3241660/library_600x900.jpg",
+          "categorias": [
+            "Terror",
+            "Supervivencia"
+          ]
+        },
+        {
+          "nombre": "Remnant: From the Ashes",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/617290/library_600x900.jpg",
+          "categorias": [
+            "Shooter",
+            "Soulslike",
+            "RPG"
+          ]
+        },
+        {
+          "nombre": "Resident Evil",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/304240/library_600x900.jpg",
+          "categorias": [
+            "Terror",
+            "Supervivencia"
+          ]
+        },
+        {
+          "nombre": "Resident Evil 2 (2019)",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/f/fd/Resident_Evil_2_Remake.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Terror",
+            "Supervivencia"
+          ]
+        },
+        {
+          "nombre": "Resident Evil 3 (2020)",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/d/dc/Resident_Evil_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Terror",
+            "Supervivencia"
+          ]
+        },
+        {
+          "nombre": "Resident Evil 5",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/21690/library_600x900.jpg",
+          "categorias": [
+            "Shooter",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Resident Evil 6",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/221040/library_600x900.jpg",
+          "categorias": [
+            "Shooter",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Resident Evil Village + DLC",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1196590/library_600x900.jpg",
+          "categorias": [
+            "Terror",
+            "Shooter",
+            "Supervivencia"
+          ]
+        },
+        {
+          "nombre": "Resident Evil Revelations",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/222480/library_600x900.jpg",
+          "categorias": [
+            "Terror",
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Rise of the Tomb Raider",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/391220/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Rocket League",
+          "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Rocket_League_coverart.jpg/960px-Rocket_League_coverart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "categorias": [
+            "Deportes",
+            "Carreras"
+          ]
+        },
+        {
+          "nombre": "Rogue Legacy",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/241600/library_600x900.jpg",
+          "categorias": [
+            "Roguelike",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "RollerCoaster Tycoon 3",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/d/d8/RCT3-cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Simulación",
+            "Estrategia"
+          ]
+        },
+        {
+          "nombre": "Ryse: Son of Rome",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/302510/library_600x900.jpg",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Sanctum 2",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/210770/library_600x900.jpg",
+          "categorias": [
+            "Estrategia",
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Satisfactory",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/526870/library_600x900.jpg",
+          "categorias": [
+            "Simulación",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Scorn",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/698670/library_600x900.jpg",
+          "categorias": [
+            "Terror",
+            "Puzle"
+          ]
+        },
+        {
+          "nombre": "Sekiro: Shadows Die Twice",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/6/6e/Sekiro_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Soulslike",
+            "Sigilo"
+          ]
+        },
+        {
+          "nombre": "Shadow of the Tomb Raider",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/1/11/Shadow_of_the_Tomb_Raider_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Sifu",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/2138710/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Lucha"
+          ]
+        },
+        {
+          "nombre": "Slime Rancher",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/433340/library_600x900.jpg",
+          "categorias": [
+            "Simulación"
+          ]
+        },
+        {
+          "nombre": "Sniper Elite V2",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/63380/library_600x900.jpg",
+          "categorias": [
+            "Shooter",
+            "Sigilo"
+          ]
+        },
+        {
+          "nombre": "SOMA",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/282140/library_600x900.jpg",
+          "categorias": [
+            "Terror",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Sons of the Forest",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1326470/library_600x900.jpg",
+          "categorias": [
+            "Supervivencia",
+            "Terror",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Spec Ops: The Line",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/5/57/Spec_Ops_The_Line_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Spyro Reignited Trilogy",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/996580/library_600x900.jpg",
+          "categorias": [
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "The Stanley Parable",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/221910/library_600x900.jpg",
+          "categorias": [
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Star Wars Jedi: Fallen Order",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172380/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Aventura",
+            "Soulslike"
+          ]
+        },
+        {
+          "nombre": "Stardew Valley",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/library_600x900.jpg",
+          "categorias": [
+            "Simulación",
+            "RPG"
+          ]
+        },
+        {
+          "nombre": "Starfield",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1716740/library_600x900.jpg",
+          "categorias": [
+            "RPG",
+            "Shooter",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Subnautica",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/264710/library_600x900.jpg",
+          "categorias": [
+            "Supervivencia",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Subnautica: Below Zero",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/848450/library_600x900.jpg",
+          "categorias": [
+            "Supervivencia",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Super Hexagon",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/221640/library_600x900.jpg",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Super Meat Boy",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/40800/library_600x900.jpg",
+          "categorias": [
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "Superhot",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/322500/library_600x900.jpg",
+          "categorias": [
+            "Shooter",
+            "Puzle"
+          ]
+        },
+        {
+          "nombre": "Superliminal",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1049410/library_600x900.jpg",
+          "categorias": [
+            "Puzle"
+          ]
+        },
+        {
+          "nombre": "Surgeon Simulator",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/233720/library_600x900.jpg",
+          "categorias": [
+            "Simulación"
+          ]
+        },
+        {
+          "nombre": "The Binding of Isaac: Rebirth",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/250900/library_600x900.jpg",
+          "categorias": [
+            "Roguelike"
+          ]
+        },
+        {
+          "nombre": "The Elder Scrolls IV: Oblivion",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/4/4b/The_Elder_Scrolls_IV_Oblivion_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "RPG",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "The Expendabros",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/5/58/The_Expendables_franchise.logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Plataformas"
+          ]
+        },
+        {
+          "nombre": "The Forest",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/242760/library_600x900.jpg",
+          "categorias": [
+            "Supervivencia",
+            "Terror",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "The Messenger",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/764790/library_600x900.jpg",
+          "categorias": [
+            "Plataformas",
+            "Metroidvania"
+          ]
+        },
+        {
+          "nombre": "The Outer Worlds",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/e/e7/The_Outer_Worlds_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "RPG",
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "The Witcher 2",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/b/b0/The_Witcher_EU_box.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "RPG"
+          ]
+        },
+        {
+          "nombre": "The Witcher 3 + DLCs",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/b/b0/The_Witcher_EU_box.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "RPG",
+            "Aventura",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "THOR.N",
+          "imagen": "https://upload.wikimedia.org/wikipedia/commons/d/d8/A_painting_by_Max_Friedrich_Koch_-_Donar-Thor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "This War of Mine",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/282070/library_600x900.jpg",
+          "categorias": [
+            "Supervivencia",
+            "Estrategia"
+          ]
+        },
+        {
+          "nombre": "Tomb Raider",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/9/9b/Tomb_Raider_Logo_2022.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Transformers: Devastation",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/8/8c/Transformers_Devastation_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "Unpacking",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1135690/library_600x900.jpg",
+          "categorias": [
+            "Puzle"
+          ]
+        },
+        {
+          "nombre": "Watch Dogs",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/d/d9/Watch_Dogs_box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Sigilo",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "Watch Dogs 2",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/447040/library_600x900.jpg",
+          "categorias": [
+            "Acción",
+            "Sigilo",
+            "Mundo abierto"
+          ]
+        },
+        {
+          "nombre": "What Remains of Edith Finch",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/501300/library_600x900.jpg",
+          "categorias": [
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Wheelmate",
+          "imagen": "",
+          "categorias": [
+            "Puzle"
+          ]
+        },
+        {
+          "nombre": "Wolfenstein II: The New Colossus",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/612880/library_600x900.jpg",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Wolfenstein: The New Order",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/201810/library_600x900.jpg",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Wolfenstein: The Old Blood",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/350080/library_600x900.jpg",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Wolfenstein: Youngblood",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1056960/library_600x900.jpg",
+          "categorias": [
+            "Shooter"
+          ]
+        },
+        {
+          "nombre": "Yakuza 0",
+          "imagen": "",
+          "categorias": [
+            "Acción",
+            "Lucha"
+          ]
+        },
+        {
+          "nombre": "Yakuza 3",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/6/6d/Yakuza3_boxart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Lucha"
+          ]
+        },
+        {
+          "nombre": "Yakuza 4",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/b/bf/Yakuza_4_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Lucha"
+          ]
+        },
+        {
+          "nombre": "Yakuza Kiwami",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/0/02/Yakuza_Kiwami_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Lucha"
+          ]
+        },
+        {
+          "nombre": "Yakuza Kiwami 2",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/7/7f/Yakuza_Kiwami_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Acción",
+            "Lucha"
+          ]
+        },
+        {
+          "nombre": "Merchant of the Skies",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1040070/library_600x900.jpg",
+          "categorias": [
+            "Simulación",
+            "Estrategia"
+          ]
+        },
+        {
+          "nombre": "Bulb Boy",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/390290/library_600x900.jpg",
+          "categorias": [
+            "Terror",
+            "Puzle"
+          ]
+        },
+        {
+          "nombre": "Killing Floor 2",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/232090/library_600x900.jpg",
+          "categorias": [
+            "Shooter",
+            "Terror"
+          ]
+        },
+        {
+          "nombre": "A Story About My Uncle",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/278360/library_600x900.jpg",
+          "categorias": [
+            "Plataformas",
+            "Aventura"
+          ]
+        },
+        {
+          "nombre": "Frostpunk 2",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1601580/library_600x900.jpg",
+          "categorias": [
+            "Estrategia",
+            "Supervivencia"
+          ]
+        },
+        {
+          "nombre": "Nine Sols",
+          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/1809540/library_600x900.jpg",
+          "categorias": [
+            "Metroidvania",
+            "Soulslike"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Wii",
+      "juegos": [
+        {
+          "nombre": "Rabbids Go Home",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/af/RabbitsCover2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Aventura",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "LEGO Indiana Jones: La trilogía original",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/e/ed/Lego_Indiana_Jones_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Aventura",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "LEGO Indiana Jones 2: La aventura continúa",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/b/bf/Lego_Indiana_Jones_2_The_Adventure_Continues_Game_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Aventura",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "LEGO Indiana Jones 3",
+          "imagen": "",
+          "categorias": [
+            "Aventura",
+            "Acción"
+          ]
+        },
+        {
+          "nombre": "New Super Mario Bros. Wii",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/8/8f/NewSuperMarioBrosWiiBoxart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Plataformas"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Switch",
+      "juegos": [
+        {
+          "nombre": "Metroid Dread",
+          "imagen": "https://upload.wikimedia.org/wikipedia/en/f/f7/Metroid_Dread_Banner.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "categorias": [
+            "Metroidvania",
+            "Acción"
+          ]
+        }
       ]
     }
   ]

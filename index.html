@@ -32,6 +32,7 @@
                background: linear-gradient(transparent, #0e141bf2 60%); }
   @keyframes entrar { from { opacity: 0; transform: translateY(16px); } }
   @media (prefers-reduced-motion: reduce) { .tile, .tile::after { animation: none; transition: none; } }
+  .icono { width: 1.3em; height: 1.3em; margin-right: 8px; vertical-align: -.3em; object-fit: contain; }
 </style>
 </head>
 <body>
@@ -49,6 +50,24 @@ let datos = [], plataforma = null, categoria = null;
 
 const categoriasDe = j => j.categorias?.length ? j.categorias : ['Sin categoría'];
 const unicas = juegos => [...new Set(juegos.flatMap(categoriasDe))].sort((a, b) => a.localeCompare(b, 'es'));
+
+// iconos genéricos por tipo de aparato
+const DIBUJOS = {
+  doble: '<rect x="5" y="2" width="14" height="9" rx="1"/><rect x="5" y="13" width="14" height="9" rx="1"/>',
+  portatil: '<rect x="1" y="6" width="22" height="12" rx="3"/><path d="M7 9h10v6H7zM3.5 12h1M19.5 12h1"/>',
+  mando: '<path d="M7 7h10c4 0 6 11 3 11-2 0-2-3-4-3H8c-2 0-2 3-4 3C1 18 3 7 7 7zM7 10v3M5.5 11.5h3M16 11h.1M18 13h.1"/>',
+  pc: '<rect x="2" y="3" width="20" height="14" rx="1"/><path d="M8 21h8M12 17v4"/>'
+};
+const TIPOS = { 'NDS': 'doble', 'N3DS': 'doble', 'PSP': 'portatil', 'PS Vita': 'portatil',
+                'Switch': 'portatil', 'Game Boy Advance': 'portatil', 'PC': 'pc' };
+
+// "icono" en juegos.json (ruta o enlace) tiene prioridad sobre el genérico
+function icono(p) {
+  if (p.icono) return crear('img', { className: 'icono', src: p.icono, alt: '' });
+  const t = document.createElement('template');
+  t.innerHTML = `<svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${DIBUJOS[TIPOS[p.nombre] ?? 'mando']}</svg>`;
+  return t.content.firstChild;
+}
 
 function botones(nav, valores, actual, textoTodos, alElegir) {
   nav.replaceChildren(...[null, ...valores].map(v => {
@@ -80,6 +99,7 @@ function pintar() {
 
   botones($('plataformas'), datos.map(p => p.nombre), plataforma, 'Todas las plataformas',
           v => { plataforma = v; pintar(); });
+  [...$('plataformas').children].slice(1).forEach((b, n) => b.prepend(icono(datos[n])));
   botones($('categorias'), disponibles, categoria, 'Todas las categorías',
           v => { categoria = v; pintar(); });
 
@@ -90,7 +110,9 @@ function pintar() {
     const seccion = crear('section');
     const grid = crear('div', { className: 'grid' });
     grid.append(...juegos.map(j => tarjeta(j, i++)));
-    seccion.append(crear('h2', { textContent: p.nombre }), grid);
+    const titulo = crear('h2');
+    titulo.append(icono(p), p.nombre);
+    seccion.append(titulo, grid);
     return [seccion];
   }));
 }
