@@ -1561,6 +1561,13 @@
           ]
         },
         {
+          "nombre": "Cars",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/edc11ad645bab544e01f77d9d4e7cff3.jpg",
+          "categorias": [
+            "Carreras"
+          ]
+        },
+        {
           "nombre": "Crysis",
           "imagen": "https://upload.wikimedia.org/wikipedia/en/e/e9/Crysis_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
           "categorias": [
