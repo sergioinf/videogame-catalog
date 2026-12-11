@@ -33,6 +33,7 @@
   @keyframes entrar { from { opacity: 0; transform: translateY(16px); } }
   @media (prefers-reduced-motion: reduce) { .tile, .tile::after { animation: none; transition: none; } }
   .icono { width: 1.3em; height: 1.3em; margin-right: 8px; vertical-align: -.3em; object-fit: contain; }
+  .cuenta { margin-left: 8px; opacity: .6; font-size: .85em; }
 </style>
 </head>
 <body>
@@ -69,6 +70,8 @@ function icono(p) {
   return t.content.firstChild;
 }
 
+const cuenta = n => crear('span', { className: 'cuenta', textContent: n });
+
 function botones(nav, valores, actual, textoTodos, alElegir) {
   nav.replaceChildren(...[null, ...valores].map(v => {
     const b = crear('button', { textContent: v ?? textoTodos, onclick: () => alElegir(v) });
@@ -99,7 +102,10 @@ function pintar() {
 
   botones($('plataformas'), datos.map(p => p.nombre), plataforma, 'Todas las plataformas',
           v => { plataforma = v; pintar(); });
-  [...$('plataformas').children].slice(1).forEach((b, n) => b.prepend(icono(datos[n])));
+  [...$('plataformas').children].slice(1).forEach((b, n) => {
+    b.prepend(icono(datos[n]));
+    b.append(cuenta(datos[n].juegos.length));
+  });
   botones($('categorias'), disponibles, categoria, 'Todas las categorías',
           v => { categoria = v; pintar(); });
 
@@ -111,7 +117,7 @@ function pintar() {
     const grid = crear('div', { className: 'grid' });
     grid.append(...juegos.map(j => tarjeta(j, i++)));
     const titulo = crear('h2');
-    titulo.append(icono(p), p.nombre);
+    titulo.append(icono(p), p.nombre, cuenta(juegos.length));
     seccion.append(titulo, grid);
     return [seccion];
   }));
