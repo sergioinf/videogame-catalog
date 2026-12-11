@@ -272,21 +272,21 @@
       "juegos": [
         {
           "nombre": "Call of Duty: World at War - Final Fronts",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/aa/Final_Fronts_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/d2af662257c2d673d8cf29d630eb25ab.jpg",
           "categorias": [
             "Shooter"
           ]
         },
         {
           "nombre": "Cars",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/c/ce/Cars_%28video_game%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/edc11ad645bab544e01f77d9d4e7cff3.jpg",
           "categorias": [
             "Carreras"
           ]
         },
         {
           "nombre": "Crash Tag Team Racing",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/5/52/TagTeamCover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/bdf1710c288bdb873025ebabe59e3c91.jpg",
           "categorias": [
             "Carreras",
             "Plataformas"
@@ -294,14 +294,14 @@
         },
         {
           "nombre": "Dragon Ball Z: Budokai Tenkaichi 3",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/c/c5/Dragon_Ball_Z_Budokai_Tenkaichi.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/2fcd824d9156e24ad1f7344c8723ab5f.jpg",
           "categorias": [
             "Lucha"
           ]
         },
         {
           "nombre": "EyeToy: Play Sports",
-          "imagen": "",
+          "imagen": "https://m.media-amazon.com/images/I/A1tjv0VuQeL.jpg",
           "categorias": [
             "Deportes",
             "Fiesta"
@@ -309,14 +309,14 @@
         },
         {
           "nombre": "Final Fantasy X",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/95831099d5d2171aea50c24de5332f73.jpg",
           "categorias": [
             "RPG"
           ]
         },
         {
           "nombre": "Formula One 06",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/a9a8442f95bbad06e32154840fe749d5.jpg",
           "categorias": [
             "Carreras",
             "Deportes"
@@ -324,14 +324,14 @@
         },
         {
           "nombre": "Iron Man",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/2b469a881b4ae48e461e3b038751ec82.jpg",
           "categorias": [
             "Acción"
           ]
         },
         {
           "nombre": "Kingdom Hearts",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/9295d93d3df3dd232405d7f06f712575.jpg",
           "categorias": [
             "RPG",
             "Acción"
@@ -339,7 +339,7 @@
         },
         {
           "nombre": "Kingdom Hearts II",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/4de0f7455c14e8aee7baa617ea72c6a3.jpg",
           "categorias": [
             "RPG",
             "Acción"
@@ -347,7 +347,7 @@
         },
         {
           "nombre": "Kung Fu Panda",
-          "imagen": "",
+          "imagen": "https://m.media-amazon.com/images/M/MV5BNTAwNmRiYjQtNWY5Zi00YmYxLThmOGYtOTUwZTcxNjc3ZjUyXkEyXkFqcGc@._V1_.jpg",
           "categorias": [
             "Acción",
             "Plataformas"
@@ -355,7 +355,7 @@
         },
         {
           "nombre": "Monster House",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/806476eb0ab5b7f212d8ef63921126b5.jpg",
           "categorias": [
             "Aventura",
             "Acción"
@@ -363,7 +363,7 @@
         },
         {
           "nombre": "Need for Speed: Most Wanted",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/a86cc0b404ab003e0badb9ed96b55ace.png",
           "categorias": [
             "Carreras",
             "Mundo abierto"
@@ -371,7 +371,7 @@
         },
         {
           "nombre": "Need for Speed: Underground 2",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/b1fc3623948313e19e252e59deef1d6c.jpg",
           "categorias": [
             "Carreras",
             "Mundo abierto"
@@ -379,14 +379,14 @@
         },
         {
           "nombre": "Rayman Raving Rabbids",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/3e358c308368853e1ee163edf300472a.jpg",
           "categorias": [
             "Fiesta"
           ]
         },
         {
           "nombre": "Shadow of the Colossus",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/acaca856b38c00847ecc1ca2c02ae4b4.jpg",
           "categorias": [
             "Acción",
             "Aventura"
@@ -394,7 +394,7 @@
         },
         {
           "nombre": "Shrek Tercero",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/368220e48bf295a2e97a87cb8d316cc1.jpg",
           "categorias": [
             "Acción",
             "Plataformas"
@@ -402,15 +402,15 @@
         },
         {
           "nombre": "Sonic Unleashed",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/b80c0932cb6f7be27c8d37b4c847a8bd.jpg",
           "categorias": [
             "Plataformas",
             "Acción"
           ]
         },
         {
-          "nombre": ": Revenge of the Fallen",
-          "imagen": "",
+          "nombre": "Transformers: La venganza de los caidos",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/f737425791d30172f2237a5703c69072.jpg",
           "categorias": [
             "Acción"
           ]
@@ -424,22 +424,22 @@
         },
         {
           "nombre": "WALL-E",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/2d19fe594336b02d930a99aae4d4df61.jpg",
           "categorias": [
             "Plataformas",
             "Aventura"
           ]
         },
         {
-          "nombre": "WRC: Rally Evolved",
-          "imagen": "",
+          "nombre": "WRC II Extreme",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/91c8b89efa0bb99436650efcd252b65f.jpg",
           "categorias": [
             "Carreras"
           ]
         },
         {
           "nombre": "ZooCube",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/0495da6cceea53413fa324ddff296c49.jpg",
           "categorias": [
             "Puzle"
           ]
@@ -828,7 +828,7 @@
         },
         {
           "nombre": "Transformers: La venganza de los caídos",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/f737425791d30172f2237a5703c69072.jpg",
           "categorias": [
             "Acción"
           ]
