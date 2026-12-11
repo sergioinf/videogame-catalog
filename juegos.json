@@ -81,21 +81,21 @@
         },
         {
           "nombre": "Mario Party DS",
-          "imagen": "",
+          "imagen": "https://m.media-amazon.com/images/I/81h7uE+PIwL.jpg",
           "categorias": [
             "Fiesta"
           ]
         },
         {
           "nombre": "Transformers: The Game - Autobots",
-          "imagen": "",
+          "imagen": "https://media.vandal.net/m/6549/20078704348_1.jpg",
           "categorias": [
             "Acción"
           ]
         },
         {
           "nombre": "Transformers: The Game - Decepticons",
-          "imagen": "",
+          "imagen": "https://m.media-amazon.com/images/I/51feVrc2sXL._AC_UF1000,1000_QL80_.jpg",
           "categorias": [
             "Acción"
           ]
@@ -107,7 +107,7 @@
       "juegos": [
         {
           "nombre": "The Legend of Zelda: Ocarina of Time 3D",
-          "imagen": "",
+          "imagen": "https://m.media-amazon.com/images/I/716cMRATF9L._AC_UF894,1000_QL80_.jpg",
           "categorias": [
             "Aventura",
             "Acción"
@@ -862,21 +862,21 @@
       "juegos": [
         {
           "nombre": "Hotline Miami",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/434f78a8eb61ea4a30c0c48cee6050df.jpg",
           "categorias": [
             "Acción"
           ]
         },
         {
           "nombre": "LittleBigPlanet PS Vita",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/5e1b98cd2ca4dcf59380d34d647bdff2.jpg",
           "categorias": [
             "Plataformas"
           ]
         },
         {
           "nombre": "God of War",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/72d0eaa80cc3412fda4a133ca1f884e8.jpg",
           "categorias": [
             "Acción",
             "Aventura"
@@ -884,7 +884,7 @@
         },
         {
           "nombre": "God of War II",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/7f5c8cbd9c1a9f0fbbb793d440dfd8e3.jpg",
           "categorias": [
             "Acción",
             "Aventura"
@@ -923,7 +923,7 @@
         },
         {
           "nombre": "Bloodborne",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/6/68/Bloodborne_Cover_Wallpaper.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/021399af062379408df9c358a1a83cdb.jpg",
           "categorias": [
             "RPG",
             "Soulslike"
@@ -946,7 +946,7 @@
         },
         {
           "nombre": "God of War III Remastered",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/8/8b/God_of_War_III_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/bc6a17604012da6895c1bacd28cdb9fa.jpg",
           "categorias": [
             "Acción"
           ]
@@ -977,7 +977,7 @@
         },
         {
           "nombre": "Just Dance 2017",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/ab/Just_Dance_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/4dad75d2365dedf73aa94b7606de7426.jpg",
           "categorias": [
             "Música y baile",
             "Fiesta"
@@ -985,7 +985,7 @@
         },
         {
           "nombre": "Just Dance 2020",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/4/4e/Just_Dance_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/6eee520b390220bbb4ac1911caf8f4d5.jpg",
           "categorias": [
             "Música y baile",
             "Fiesta"
@@ -993,7 +993,7 @@
         },
         {
           "nombre": "Just Dance 2021",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/af/Just_Dance_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/a1deea441af68bdd5d6246f4a3faf035.jpg",
           "categorias": [
             "Música y baile",
             "Fiesta"
@@ -1001,7 +1001,7 @@
         },
         {
           "nombre": "Kingdom Hearts HD 1.5 + 2.5 Remix",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/1/19/KH_HD_2.5_ReMIX_NA_Boxart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/1593937e2099ea418f9c25f83e5425aa.jpg",
           "categorias": [
             "RPG",
             "Acción"
@@ -1009,7 +1009,7 @@
         },
         {
           "nombre": "Kingdom Hearts HD 2.8 Final Chapter Prologue",
-          "imagen": "https://cdn.cloudflare.steamstatic.com/steam/apps/2552440/library_600x900.jpg",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/5d9e3b992daff42b59558057d964145d.jpg",
           "categorias": [
             "RPG",
             "Acción"
@@ -1017,7 +1017,7 @@
         },
         {
           "nombre": "Kingdom Hearts III",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/812de5bb5b057f52381805d762962e80.jpg",
           "categorias": [
             "RPG",
             "Acción"
@@ -1025,14 +1025,14 @@
         },
         {
           "nombre": "LittleBigPlanet 3",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/f36d015d428b570f21a7e947146729d5.jpg",
           "categorias": [
             "Plataformas"
           ]
         },
         {
           "nombre": "MediEvil (2019)",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/61afb4aa5e1774438c2da680977be5b1.jpg",
           "categorias": [
             "Acción",
             "Aventura"
@@ -1056,7 +1056,7 @@
         },
         {
           "nombre": "NieR Replicant",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/9dcecafda1dec7a08c0630b896ff82cc.jpg",
           "categorias": [
             "Acción",
             "RPG"
@@ -1064,7 +1064,7 @@
         },
         {
           "nombre": "Ratchet & Clank (2016)",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/00f2fbba92807a274d1a5a1b584df457.jpg",
           "categorias": [
             "Plataformas",
             "Shooter"
@@ -1072,7 +1072,7 @@
         },
         {
           "nombre": "Shadow of the Colossus (2018)",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/a/a4/ShadowOfTheColossus2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/c3683358b4fc45b7c1a7f333539f3409.jpg",
           "categorias": [
             "Acción",
             "Aventura"
@@ -1089,7 +1089,7 @@
         },
         {
           "nombre": "The Last Guardian",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/2/25/The_Last_Guardian_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/e9b9c7d03127278075f1d70bab86bca5.jpg",
           "categorias": [
             "Aventura",
             "Puzle"
@@ -1113,7 +1113,7 @@
         },
         {
           "nombre": "Uncharted 2: El reino de los ladrones",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/7/7b/Uncharted_2_box_artwork.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/7f8d79e1bfaa36d8cd59830d559c5df3.jpg",
           "categorias": [
             "Acción",
             "Aventura"
@@ -1121,7 +1121,7 @@
         },
         {
           "nombre": "Uncharted 3: La traición de Drake",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/0/02/Uncharted_3_Boxart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/c77fe938475d68aecc38d2a49400979b.jpg",
           "categorias": [
             "Acción",
             "Aventura"
@@ -1129,7 +1129,7 @@
         },
         {
           "nombre": "Uncharted 4: El desenlace del ladrón",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/1/1a/Uncharted_4_box_artwork.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/6fe386b00d7a58df2ee236b3bf339e6b.jpg",
           "categorias": [
             "Acción",
             "Aventura"
@@ -1137,7 +1137,7 @@
         },
         {
           "nombre": "Uncharted: El tesoro de Drake",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/5/5b/Uncharted_Drake%27s_Fortune.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/6b36339afe9ff0d156ad56f6c3fd11a0.jpg",
           "categorias": [
             "Acción",
             "Aventura"
@@ -1149,6 +1149,13 @@
           "categorias": [
             "Acción",
             "Aventura"
+          ]
+        },
+        {
+          "nombre": "Final Fantasy X",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/16156a37356c06e0dd33b7e21241afaa.jpg",
+          "categorias": [
+            "RPG"
           ]
         }
       ]
@@ -1165,14 +1172,14 @@
         },
         {
           "nombre": "Astro's Playroom",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/d9fa4f50e0f26e4fd6b05399dac4b969.jpg",
           "categorias": [
             "Plataformas"
           ]
         },
         {
           "nombre": "Ghost of Tsushima + Isla Iki",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/e46c1e3eb965bf6b9d5d3af79d918fce.jpg",
           "categorias": [
             "Acción",
             "Aventura",
@@ -1182,7 +1189,7 @@
         },
         {
           "nombre": "Gran Turismo 7",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/db0097b1e6998853db2e7411951f3d30.jpg",
           "categorias": [
             "Carreras",
             "Simulación"
@@ -1198,7 +1205,7 @@
         },
         {
           "nombre": "Resident Evil 4 (2023)",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/093847a6f63eabca9b12d33661376d90.jpg",
           "categorias": [
             "Terror",
             "Shooter",
@@ -1232,26 +1239,11 @@
           ]
         },
         {
-          "nombre": "Final Fantasy VII Remake",
-          "imagen": "",
-          "categorias": [
-            "RPG",
-            "Acción"
-          ]
-        },
-        {
           "nombre": "Final Fantasy VII Remake: Intermission",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/0dadc6917e30e6c46d8dc2a802a11917.jpg",
           "categorias": [
             "RPG",
             "Acción"
-          ]
-        },
-        {
-          "nombre": "Final Fantasy X",
-          "imagen": "",
-          "categorias": [
-            "RPG"
           ]
         }
       ]
@@ -1399,7 +1391,7 @@
         },
         {
           "nombre": "BioShock",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/8/86/Bioshock_series.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/9f3c7d34f039deea6e0b444c8c8a3bbc.jpg",
           "categorias": [
             "Shooter",
             "Aventura"
@@ -1689,7 +1681,7 @@
         },
         {
           "nombre": "Devil May Cry",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/1/1e/DMC1FrontCover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/a51ab59de814cb28cb3324a0d3e23d18.jpg",
           "categorias": [
             "Acción"
           ]
@@ -1703,7 +1695,7 @@
         },
         {
           "nombre": "Devil May Cry 3",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/1/1e/DMC1FrontCover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/eeda7b9882543ce81b18415f5e6b42e4.jpg",
           "categorias": [
             "Acción"
           ]
@@ -2140,7 +2132,7 @@
         },
         {
           "nombre": "League of Legends",
-          "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/League_of_Legends_2019_vector.svg/960px-League_of_Legends_2019_vector.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/cf29ee336b07c0572c810f62f5543525.jpg",
           "categorias": [
             "Estrategia"
           ]
@@ -2766,14 +2758,14 @@
         },
         {
           "nombre": "The Witcher 2",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/b/b0/The_Witcher_EU_box.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/b16ceb266f8498138c41fd6bde9d51b4.jpg",
           "categorias": [
             "RPG"
           ]
         },
         {
           "nombre": "The Witcher 3 + DLCs",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/b/b0/The_Witcher_EU_box.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/2f87d717bf556321774d1b4975d2e1c1.jpg",
           "categorias": [
             "RPG",
             "Aventura",
@@ -2782,7 +2774,7 @@
         },
         {
           "nombre": "THOR.N",
-          "imagen": "https://upload.wikimedia.org/wikipedia/commons/d/d8/A_painting_by_Max_Friedrich_Koch_-_Donar-Thor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/60ffb5e97e604c468db18131b1cd7e56.jpg",
           "categorias": [
             "Acción"
           ]
@@ -2844,7 +2836,7 @@
         },
         {
           "nombre": "Wheelmate",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/f8c735469cf19fcec3d451e9b85b7ca0.jpg",
           "categorias": [
             "Puzle"
           ]
@@ -2879,7 +2871,7 @@
         },
         {
           "nombre": "Yakuza 0",
-          "imagen": "",
+          "imagen": "https://cdn2.steamgriddb.com/thumb/03435e70b2d275b16191f12f3b41df2f.jpg",
           "categorias": [
             "Acción",
             "Lucha"
@@ -2981,22 +2973,6 @@
         {
           "nombre": "LEGO Indiana Jones: La trilogía original",
           "imagen": "https://upload.wikimedia.org/wikipedia/en/e/ed/Lego_Indiana_Jones_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-          "categorias": [
-            "Aventura",
-            "Acción"
-          ]
-        },
-        {
-          "nombre": "LEGO Indiana Jones 2: La aventura continúa",
-          "imagen": "https://upload.wikimedia.org/wikipedia/en/b/bf/Lego_Indiana_Jones_2_The_Adventure_Continues_Game_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-          "categorias": [
-            "Aventura",
-            "Acción"
-          ]
-        },
-        {
-          "nombre": "LEGO Indiana Jones 3",
-          "imagen": "",
           "categorias": [
             "Aventura",
             "Acción"
